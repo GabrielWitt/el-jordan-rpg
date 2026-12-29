@@ -15,71 +15,52 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="DPad" type="Control" parent="Root"]
+[node name="MoveJoystick" type="VirtualJoystick" parent="Root"]
 layout_mode = 1
-anchors_preset = 2
-anchor_top = 1.0
+anchors_preset = 0
+anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 14.0
-offset_top = -126.0
-offset_right = 128.0
-offset_bottom = -12.0
-grow_vertical = 0
-mouse_filter = 2
+offset_left = 8.0
+offset_top = 58.0
+offset_right = 0.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+joystick_mode = 1
+visibility_mode = 1
+joystick_size = 96.0
+tip_size = 44.0
+deadzone_ratio = 0.2
+clampzone_ratio = 1.0
+initial_offset_ratio = Vector2(0.35, 0.72)
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_up"
+action_down = &"move_down"
 
-[node name="Up" type="Button" parent="Root/DPad"]
-layout_mode = 0
-offset_left = 36.0
-offset_top = 0.0
-offset_right = 76.0
-offset_bottom = 36.0
-theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
-theme_override_font_sizes/font_size = 13
-text = "▲"
-
-[node name="Down" type="Button" parent="Root/DPad"]
-layout_mode = 0
-offset_left = 36.0
-offset_top = 72.0
-offset_right = 76.0
-offset_bottom = 108.0
-theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
-theme_override_font_sizes/font_size = 13
-text = "▼"
-
-[node name="Left" type="Button" parent="Root/DPad"]
-layout_mode = 0
-offset_left = 0.0
-offset_top = 36.0
-offset_right = 38.0
-offset_bottom = 72.0
-theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
-theme_override_font_sizes/font_size = 13
-text = "◄"
-
-[node name="Right" type="Button" parent="Root/DPad"]
-layout_mode = 0
-offset_left = 74.0
-offset_top = 36.0
-offset_right = 112.0
-offset_bottom = 72.0
-theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
-theme_override_font_sizes/font_size = 13
-text = "►"
-
-[node name="ActionButton" type="Button" parent="Root"]
+[node name="ActionButton" type="PanelContainer" parent="Root"]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -74.0
-offset_top = -82.0
-offset_right = -20.0
-offset_bottom = -28.0
+offset_left = -104.0
+offset_top = -104.0
+offset_right = -22.0
+offset_bottom = -22.0
 grow_horizontal = 0
 grow_vertical = 0
-theme_override_colors/font_color = Color(1, 0.97, 0.86, 1)
-theme_override_font_sizes/font_size = 18
+mouse_filter = 2
+
+[node name="ActionLabel" type="Label" parent="Root/ActionButton"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.88, 0.95)
+theme_override_colors/font_outline_color = Color(0.18, 0.11, 0.04, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 26
 text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1

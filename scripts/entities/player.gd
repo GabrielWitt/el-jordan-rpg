@@ -76,7 +76,7 @@ func _physics_process(delta: float) -> void:
 		_apply_frame()
 		return
 
-	var input_vec := Input.get_vector("move_left", "move_right", "move_up", "move_down")
+	var input_vec := Input.get_vector("move_left", "move_right", "move_up", "move_down", 0.0)
 	if input_vec.length() > 1.0:
 		input_vec = input_vec.normalized()
 

@@ -324,7 +324,7 @@ func _on_dialogue_opened() -> void:
 	player.movement_locked = true
 	patrol_enemy.paused = true
 	scout_npc.set_prompt_enabled(false)
-	touch_controls.visible = false
+	touch_controls.set_temporarily_hidden(true)
 	hud.set_hint_visible(false)
 
 
@@ -332,7 +332,7 @@ func _on_dialogue_closed() -> void:
 	player.movement_locked = false
 	patrol_enemy.paused = false
 	scout_npc.set_prompt_enabled(true)
-	touch_controls.visible = true
+	touch_controls.set_temporarily_hidden(false)
 	hud.set_hint_visible(true)
 
 
