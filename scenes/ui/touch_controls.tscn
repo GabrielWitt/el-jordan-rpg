@@ -1,0 +1,85 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/touch_controls.gd" id="1_touch"]
+
+[node name="TouchControls" type="CanvasLayer"]
+layer = 15
+script = ExtResource("1_touch")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DPad" type="Control" parent="Root"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -126.0
+offset_right = 128.0
+offset_bottom = -12.0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Up" type="Button" parent="Root/DPad"]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 0.0
+offset_right = 76.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "▲"
+
+[node name="Down" type="Button" parent="Root/DPad"]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 72.0
+offset_right = 76.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "▼"
+
+[node name="Left" type="Button" parent="Root/DPad"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 36.0
+offset_right = 38.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "◄"
+
+[node name="Right" type="Button" parent="Root/DPad"]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 36.0
+offset_right = 112.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "►"
+
+[node name="ActionButton" type="Button" parent="Root"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -74.0
+offset_top = -82.0
+offset_right = -20.0
+offset_bottom = -28.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 0.97, 0.86, 1)
+theme_override_font_sizes/font_size = 18
+text = "E"

@@ -1,0 +1,110 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_hud"]
+
+[node name="GameHUD" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopLeft" type="VBoxContainer" parent="Root"]
+layout_mode = 1
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 260.0
+offset_bottom = 60.0
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="HeartsRow" type="HBoxContainer" parent="Root/TopLeft"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="ChapterLabel" type="Label" parent="Root/TopLeft"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.93, 0.78, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.08, 0.05, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 11
+text = "Cap. 1: El Jordán • Etapa 1"
+
+[node name="TopRight" type="VBoxContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -280.0
+offset_top = 8.0
+offset_right = -10.0
+offset_bottom = 62.0
+grow_horizontal = 0
+mouse_filter = 2
+alignment = 0
+theme_override_constants/separation = 3
+
+[node name="LangButton" type="Button" parent="Root/TopRight"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_colors/font_color = Color(0.99, 0.91, 0.66, 1)
+theme_override_font_sizes/font_size = 10
+text = "ES / EN"
+
+[node name="ObjectiveLabel" type="Label" parent="Root/TopRight"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.94, 0.89, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.06, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 9
+text = "Habla con el Explorador (E)"
+horizontal_alignment = 2
+autowrap_mode = 2
+
+[node name="RespawnBanner" type="PanelContainer" parent="Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -130.0
+offset_top = 48.0
+offset_right = 130.0
+offset_bottom = 80.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="RespawnLabel" type="Label" parent="Root/RespawnBanner"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.86, 1)
+theme_override_font_sizes/font_size = 11
+text = "¡Has caído!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BottomHint" type="Label" parent="Root"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -195.0
+offset_top = -18.0
+offset_right = 195.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.95, 0.92, 0.84, 0.9)
+theme_override_colors/font_outline_color = Color(0.08, 0.06, 0.04, 0.95)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 9
+text = "WASD/Flechas: Mover  •  E/Espacio: Hablar  •  L: ES/EN"
+horizontal_alignment = 1
