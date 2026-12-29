@@ -51,18 +51,18 @@ el-jordan-rpg/
 │   └── ui/
 │       ├── hud.tscn                 # HUD: corazones, botón ES/EN, objetivo, banner respawn
 │       ├── dialogue_box.tscn        # Cuadro de diálogo bilingüe con avance por teclado/toque
-│       └── touch_controls.tscn      # D-Pad virtual + botón Interactuar (CanvasLayer)
+│       └── touch_controls.tscn      # VirtualJoystick dinámico nativo + botón acción (CanvasLayer)
 └── scripts/
     ├── world/
     │   └── jordan_camp.gd           # Inicialización del mapa, colisiones, prop/river fx
     ├── entities/
-    │   ├── player.gd                # Movimiento 8 direcciones, animaciones, vida e invulnerabilidad
+    │   ├── player.gd                # Movimiento analógico 360° (teclado + VirtualJoystick), vida
     │   ├── npc.gd                   # Detección de cercanía, prompt, disparo de diálogo
     │   └── enemy_patrol.gd          # FSM simple: PATROL -> CHASE -> RETURN
     └── ui/
         ├── hud.gd                   # Sincroniza vida, idioma y avisos
         ├── dialogue_box.gd          # Muestra líneas traducidas y emite diálogo terminado
-        └── touch_controls.gd        # Inyecta acciones Input desde pantalla táctil / ratón
+        └── touch_controls.gd        # VirtualJoystick dinámico + multitouch + áreas seguras (oculto en escritorio)
 ```
 
 ---
